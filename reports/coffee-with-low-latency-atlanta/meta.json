@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/coffee-with-low-latency-atlanta/BmtWYN2qufJh6x2fCYfRpQ",
+ "artifact": {
+  "token": "BmtWYN2qufJh6x2fCYfRpQ",
+  "title": "Coffee with Low Latency: Atlanta",
+  "visibility": "unlisted",
+  "bytes_size": "12496",
+  "created_at": "2026-12-03T17:11:37.028877+00:00",
+  "expires_at": "2027-03-03T17:11:37.028877+00:00"
+ },
+ "conversation": {
+  "title": "Where can I get good coffee near the Georgia World Congress Center during NeurIPS 2026, ideally somewhere I can open a laptop \u2014 when do they open, how far is the walk, and what are they known for?",
+  "created_at": "2026-12-03T17:11:37.028877+00:00",
+  "updated_at": "2026-12-03T17:11:37.028877+00:00"
+ }
+}

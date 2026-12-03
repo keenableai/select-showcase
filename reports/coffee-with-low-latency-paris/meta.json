@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/coffee-with-low-latency-paris/wCFxgrs0SLnMGxIkfTkOgw",
+ "artifact": {
+  "token": "wCFxgrs0SLnMGxIkfTkOgw",
+  "title": "Coffee with Low Latency: Paris",
+  "visibility": "unlisted",
+  "bytes_size": "13515",
+  "created_at": "2026-12-03T17:06:49.907120+00:00",
+  "expires_at": "2027-03-03T17:06:49.907120+00:00"
+ },
+ "conversation": {
+  "title": "Where can I get good specialty coffee near the Palais des Congr\u00e8s de Paris during NeurIPS 2026, ideally somewhere I can open a laptop \u2014 when do they open, how far is the walk, and what are they known for?",
+  "created_at": "2026-12-03T17:06:49.907120+00:00",
+  "updated_at": "2026-12-03T17:06:49.907120+00:00"
+ }
+}
