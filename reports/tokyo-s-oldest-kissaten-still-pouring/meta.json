@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/tokyo-s-oldest-kissaten-still-pouring/n05KR_hm35wlzwSEG8b5MQ",
+ "artifact": {
+  "token": "n05KR_hm35wlzwSEG8b5MQ",
+  "title": "Tokyo's oldest kissaten still pouring",
+  "visibility": "unlisted",
+  "bytes_size": "18339",
+  "created_at": "2026-12-03T08:20:57.296076+00:00",
+  "expires_at": "2027-03-04T08:43:33.047132+00:00"
+ },
+ "conversation": {
+  "title": "Where are Tokyo's oldest kissaten coffee houses that are still open, and when did each open?",
+  "created_at": "2026-12-03T08:20:57.296076+00:00",
+  "updated_at": "2026-12-03T08:20:57.296076+00:00"
+ }
+}

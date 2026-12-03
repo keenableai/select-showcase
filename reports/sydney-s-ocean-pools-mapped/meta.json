@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/sydney-s-ocean-pools-mapped/vgIq8Fck90uJ23TDb2NJKQ",
+ "artifact": {
+  "token": "vgIq8Fck90uJ23TDb2NJKQ",
+  "title": "Sydney's Ocean Pools, Mapped",
+  "visibility": "unlisted",
+  "bytes_size": "29168",
+  "created_at": "2026-12-03T08:11:41.311578+00:00",
+  "expires_at": "2027-03-04T08:43:32.197753+00:00"
+ },
+ "conversation": {
+  "title": "Where are Sydney's ocean rock pools, and which ones are free to swim in?",
+  "created_at": "2026-12-03T08:11:41.311578+00:00",
+  "updated_at": "2026-12-03T08:11:41.311578+00:00"
+ }
+}
