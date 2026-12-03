@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/the-world-s-cheapest-michelin-starred-meals-2026/KQ_1RM1e_SIdIgwAjub0kQ",
+ "artifact": {
+  "token": "KQ_1RM1e_SIdIgwAjub0kQ",
+  "title": "The world's cheapest Michelin-starred meals, 2026",
+  "visibility": "unlisted",
+  "bytes_size": "16944",
+  "created_at": "2026-12-03T08:33:02.707289+00:00",
+  "expires_at": "2027-03-04T08:43:35.213365+00:00"
+ },
+ "conversation": {
+  "title": "What are the cheapest Michelin-starred meals in the world in 2026, and where are they?",
+  "created_at": "2026-12-03T08:33:02.707289+00:00",
+  "updated_at": "2026-12-03T08:33:02.707289+00:00"
+ }
+}

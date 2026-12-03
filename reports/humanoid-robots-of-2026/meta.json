@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/humanoid-robots-of-2026/405KApklj4T-1U00r1yf0w",
+ "artifact": {
+  "token": "405KApklj4T-1U00r1yf0w",
+  "title": "Humanoid robots of 2026",
+  "visibility": "unlisted",
+  "bytes_size": "27261",
+  "created_at": "2026-12-03T08:29:28.603445+00:00",
+  "expires_at": "2027-03-04T08:43:34.305449+00:00"
+ },
+ "conversation": {
+  "title": "Which humanoid robots were announced or shipped in 2026, by whom, from which country, and at what price?",
+  "created_at": "2026-12-03T08:29:28.603445+00:00",
+  "updated_at": "2026-12-03T08:29:28.603445+00:00"
+ }
+}

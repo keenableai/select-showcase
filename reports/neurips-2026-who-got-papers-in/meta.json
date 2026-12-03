@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/neurips-2026-who-got-papers-in/wIO-_gnNy8qWBw8AaMxxcQ",
+ "artifact": {
+  "token": "wIO-_gnNy8qWBw8AaMxxcQ",
+  "title": "NeurIPS 2026: who got papers in",
+  "visibility": "unlisted",
+  "bytes_size": "20635",
+  "created_at": "2026-12-03T08:38:59.928368+00:00",
+  "expires_at": "2027-03-04T08:43:32.681229+00:00"
+ },
+ "conversation": {
+  "title": "Which companies and universities had the most papers accepted at NeurIPS 2026, and how many came from startups rather than big labs?",
+  "created_at": "2026-12-03T08:38:59.928368+00:00",
+  "updated_at": "2026-12-03T08:38:59.928368+00:00"
+ }
+}
