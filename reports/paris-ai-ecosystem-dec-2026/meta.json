@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/paris-ai-ecosystem-dec-2026/VpXiW7rYM2149FKGpWX2rg",
+ "artifact": {
+  "token": "VpXiW7rYM2149FKGpWX2rg",
+  "title": "Paris AI ecosystem, Dec 2026",
+  "visibility": "unlisted",
+  "bytes_size": "30040",
+  "created_at": "2026-12-03T13:02:35.289062+00:00",
+  "expires_at": "2027-03-03T13:02:35.289062+00:00"
+ },
+ "conversation": {
+  "title": "Map the Paris AI ecosystem: the big labs (FAIR Paris, Google DeepMind Paris, Kyutai...) and the startups (Mistral, H, ...) with their funding and founding year.",
+  "created_at": "2026-12-03T13:02:35.289062+00:00",
+  "updated_at": "2026-12-03T13:02:35.289062+00:00"
+ }
+}

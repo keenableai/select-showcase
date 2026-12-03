@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/sydney-s-oldest-pubs-still-pouring/eyuDhkey3TMjuVMm3O3Cyg",
+ "artifact": {
+  "token": "eyuDhkey3TMjuVMm3O3Cyg",
+  "title": "Sydney's oldest pubs still pouring",
+  "visibility": "unlisted",
+  "bytes_size": "25114",
+  "created_at": "2026-12-03T13:51:52.605270+00:00",
+  "expires_at": "2027-03-03T13:51:52.605270+00:00"
+ },
+ "conversation": {
+  "title": "Which of Sydney's oldest pubs are still pouring today? Map them with the year each was first licensed.",
+  "created_at": "2026-12-03T13:51:52.605270+00:00",
+  "updated_at": "2026-12-03T13:51:52.605270+00:00"
+ }
+}
