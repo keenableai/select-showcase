@@ -18,6 +18,9 @@ the run produced.
   - `preview.png`: a full-page screenshot of the report.
 - `site_assets/`: brand fonts (SIL OFL) and logos for the site pages.
 - `scripts/build_site.py`: generates the site into `_site/`.
+- `scripts/pin_reports.py`: keeps the report links from expiring. SELECT
+  ends a report 90 days after its last view unless Keenable staff pin it;
+  the script pins every report here and needs a staff credential.
 
 ## Build
 
