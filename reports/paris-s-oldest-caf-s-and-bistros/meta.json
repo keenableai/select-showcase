@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/paris-s-oldest-caf-s-and-bistros/0_cf2jEqHbiI-nkfCvv1MQ",
+ "artifact": {
+  "token": "0_cf2jEqHbiI-nkfCvv1MQ",
+  "title": "Paris's oldest caf\u00e9s and bistros",
+  "visibility": "unlisted",
+  "bytes_size": "34318",
+  "created_at": "2026-12-03T13:52:53.023125+00:00",
+  "expires_at": "2027-03-03T13:52:53.023125+00:00"
+ },
+ "conversation": {
+  "title": "Which of Paris's oldest caf\u00e9s, brasseries and bistros are still serving? Map them with the year each opened.",
+  "created_at": "2026-12-03T13:52:53.023125+00:00",
+  "updated_at": "2026-12-03T13:52:53.023125+00:00"
+ }
+}

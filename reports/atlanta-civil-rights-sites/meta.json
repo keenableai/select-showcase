@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/atlanta-civil-rights-sites/ODZY3---IN61vcQKWsf0uA",
+ "artifact": {
+  "token": "ODZY3---IN61vcQKWsf0uA",
+  "title": "Atlanta civil rights sites",
+  "visibility": "unlisted",
+  "bytes_size": "27641",
+  "created_at": "2026-12-03T13:54:48.941295+00:00",
+  "expires_at": "2027-03-03T13:54:48.941295+00:00"
+ },
+ "conversation": {
+  "title": "Map Atlanta's civil rights history sites (the King Center, Ebenezer Baptist and the rest) with what happened at each and the year.",
+  "created_at": "2026-12-03T13:54:48.941295+00:00",
+  "updated_at": "2026-12-03T13:54:48.941295+00:00"
+ }
+}

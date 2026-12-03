@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/atlanta-barbecue-and-soul-food/mTIFDKlEov1w1OInBy9HQg",
+ "artifact": {
+  "token": "mTIFDKlEov1w1OInBy9HQg",
+  "title": "Atlanta barbecue and soul food",
+  "visibility": "unlisted",
+  "bytes_size": "21326",
+  "created_at": "2026-12-03T13:20:28.723954+00:00",
+  "expires_at": "2027-03-03T13:20:28.723954+00:00"
+ },
+ "conversation": {
+  "title": "Map Atlanta's essential barbecue and soul food institutions, with the year each opened.",
+  "created_at": "2026-12-03T13:20:28.723954+00:00",
+  "updated_at": "2026-12-03T13:20:28.723954+00:00"
+ }
+}
