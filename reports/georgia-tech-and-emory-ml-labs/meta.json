@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/georgia-tech-and-emory-ml-labs/je55Ex2idb2wdXdkCaqcWg",
+ "artifact": {
+  "token": "je55Ex2idb2wdXdkCaqcWg",
+  "title": "Georgia Tech and Emory ML Labs",
+  "visibility": "unlisted",
+  "bytes_size": "17993",
+  "created_at": "2026-12-03T16:45:08.208100+00:00",
+  "expires_at": "2027-03-04T16:48:11.513329+00:00"
+ },
+ "conversation": {
+  "title": "Which machine learning labs at Georgia Tech and Emory should I know about, and what does each one work on?",
+  "created_at": "2026-12-03T16:45:08.208100+00:00",
+  "updated_at": "2026-12-03T16:45:08.208100+00:00"
+ }
+}

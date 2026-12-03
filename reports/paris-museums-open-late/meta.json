@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/paris-museums-open-late/n053QDWlEdT0w0ReU2-0Lg",
+ "artifact": {
+  "token": "n053QDWlEdT0w0ReU2-0Lg",
+  "title": "Paris Museums Open Late",
+  "visibility": "unlisted",
+  "bytes_size": "17129",
+  "created_at": "2026-12-03T16:50:02.220071+00:00",
+  "expires_at": "2027-03-03T16:50:02.220071+00:00"
+ },
+ "conversation": {
+  "title": "Which Paris museums and galleries stay open late, on which evening and until when?",
+  "created_at": "2026-12-03T16:50:02.220071+00:00",
+  "updated_at": "2026-12-03T16:50:02.220071+00:00"
+ }
+}

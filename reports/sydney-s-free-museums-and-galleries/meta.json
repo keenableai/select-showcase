@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/sydney-s-free-museums-and-galleries/ZEVwmhX4Ggl4OGtU8bh0ZQ",
+ "artifact": {
+  "token": "ZEVwmhX4Ggl4OGtU8bh0ZQ",
+  "title": "Sydney's Free Museums and Galleries",
+  "visibility": "unlisted",
+  "bytes_size": "12350",
+  "created_at": "2026-12-03T16:31:14.283842+00:00",
+  "expires_at": "2027-03-04T16:46:29.380031+00:00"
+ },
+ "conversation": {
+  "title": "Which museums and galleries in Sydney are free to visit, where are they, and when are they open late?",
+  "created_at": "2026-12-03T16:31:14.283842+00:00",
+  "updated_at": "2026-12-03T16:31:14.283842+00:00"
+ }
+}
