@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/late-night-food-near-gwcc-atlanta/1AjQ5ejm8vYKlRseOVgWwg",
+ "artifact": {
+  "token": "1AjQ5ejm8vYKlRseOVgWwg",
+  "title": "Late-night food near GWCC Atlanta",
+  "visibility": "unlisted",
+  "bytes_size": "16332",
+  "created_at": "2026-12-03T17:20:29.625067+00:00",
+  "expires_at": "2027-03-03T17:20:29.625067+00:00"
+ },
+ "conversation": {
+  "title": "Where can a NeurIPS 2026 attendee at the Georgia World Congress Center in Atlanta (9\u201313 December 2026) still get food late at night after the poster sessions, with closing times and how far each place is from the venue?",
+  "created_at": "2026-12-03T17:20:29.625067+00:00",
+  "updated_at": "2026-12-03T17:20:29.625067+00:00"
+ }
+}

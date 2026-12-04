@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/escapes-from-icc-sydney-by-public-transport/zNm_6jEm_bGzg7c7PEizHw",
+ "artifact": {
+  "token": "zNm_6jEm_bGzg7c7PEizHw",
+  "title": "Escapes from ICC Sydney by public transport",
+  "visibility": "unlisted",
+  "bytes_size": "13112",
+  "created_at": "2026-12-03T17:21:54.839821+00:00",
+  "expires_at": "2027-03-03T17:21:54.839821+00:00"
+ },
+ "conversation": {
+  "title": "Where can a NeurIPS 2026 attendee at ICC Sydney (Darling Harbour, 6\u201312 December 2026) escape to for a few hours or a day by public transport, how long does it take from the venue, and what does it cost?",
+  "created_at": "2026-12-03T17:21:54.839821+00:00",
+  "updated_at": "2026-12-03T17:21:54.839821+00:00"
+ }
+}

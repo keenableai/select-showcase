@@ -1,0 +1,15 @@
+{
+ "report_url": "https://select.keenable.ai/r/morning-runs-near-the-palais-des-congr-s/N1EX8PW5oAH-AbAiwbBB_g",
+ "artifact": {
+  "token": "N1EX8PW5oAH-AbAiwbBB_g",
+  "title": "Morning runs near the Palais des Congr\u00e8s",
+  "visibility": "unlisted",
+  "created_at": "2026-12-04T09:40:15.707571+00:00",
+  "expires_at": "2027-03-04T09:40:15.707571+00:00"
+ },
+ "conversation": {
+  "title": "Where are good morning running routes near the Palais des Congr\u00e8s (Porte Maillot) during NeurIPS 2026, with distance, terrain and where they start?",
+  "created_at": "2026-12-04T09:40:15.707571+00:00",
+  "updated_at": "2026-12-04T09:40:15.707571+00:00"
+ }
+}

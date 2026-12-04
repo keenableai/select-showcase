@@ -1,0 +1,16 @@
+{
+ "report_url": "https://select.keenable.ai/r/coffee-with-low-latency-sydney/JcdWw9yl3aPhVvuygR3QIg",
+ "artifact": {
+  "token": "JcdWw9yl3aPhVvuygR3QIg",
+  "title": "Coffee with Low Latency: Sydney",
+  "visibility": "unlisted",
+  "bytes_size": "14516",
+  "created_at": "2026-12-03T17:03:02.888483+00:00",
+  "expires_at": "2027-03-03T17:03:02.888483+00:00"
+ },
+ "conversation": {
+  "title": "Where can I get good specialty coffee near ICC Sydney during NeurIPS 2026, ideally somewhere I can open a laptop \u2014 when do they open, how far is the walk, and what are they known for?",
+  "created_at": "2026-12-03T17:03:02.888483+00:00",
+  "updated_at": "2026-12-03T17:03:02.888483+00:00"
+ }
+}
