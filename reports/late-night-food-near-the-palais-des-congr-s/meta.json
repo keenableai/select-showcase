@@ -1,0 +1,15 @@
+{
+ "report_url": "https://select.keenable.ai/r/late-night-food-near-the-palais-des-congr-s/p8YnvNsS2STLpygcPGiK7A",
+ "artifact": {
+  "token": "p8YnvNsS2STLpygcPGiK7A",
+  "title": "Late-night food near the Palais des Congr\u00e8s",
+  "visibility": "unlisted",
+  "created_at": "2026-12-04T09:43:36.895585+00:00",
+  "expires_at": "2027-03-04T09:43:36.895585+00:00"
+ },
+ "conversation": {
+  "title": "Where can a NeurIPS 2026 attendee at the Palais des Congr\u00e8s still get food late at night after the sessions, with closing times and how far each place is from the venue?",
+  "created_at": "2026-12-04T09:43:36.895585+00:00",
+  "updated_at": "2026-12-04T09:43:36.895585+00:00"
+ }
+}
